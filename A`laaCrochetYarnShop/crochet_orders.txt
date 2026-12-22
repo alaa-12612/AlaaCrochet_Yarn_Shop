@@ -1,0 +1,114 @@
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-12 15:59:35
+----------------------------------
+Cotton Yarn (red) | Quantity: 19 | Price: 150.0 EGP | Subtotal: 2850.0 EGP
+----------------------------------
+TOTAL: 2850.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-12 16:16:03
+----------------------------------
+Wool Yarn (gray) | Quantity: 10 | Price: 80.0 EGP | Subtotal: 800.0 EGP
+----------------------------------
+TOTAL: 800.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-12 16:19:54
+----------------------------------
+Acrylic Yarn (red) | Quantity: 10 | Price: 20.0 EGP | Subtotal: 200.0 EGP
+----------------------------------
+TOTAL: 200.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-12 22:54:15
+----------------------------------
+hook | Quantity: 15 | Price: 15.0 EGP | Subtotal: 225.0 EGP
+----------------------------------
+TOTAL: 225.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-12 23:21:08
+----------------------------------
+hook | Quantity: 1 | Price: 15.0 EGP | Subtotal: 15.0 EGP
+Wool Yarn (gray) | Quantity: 2 | Price: 80.0 EGP | Subtotal: 160.0 EGP
+----------------------------------
+TOTAL: 175.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-13 00:51:59
+----------------------------------
+Wool Yarn (gray) | Quantity: 10 | Price: 80.0 EGP | Subtotal: 800.0 EGP
+----------------------------------
+TOTAL: 800.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-15 19:58:59
+----------------------------------
+hook | Quantity: 1 | Price: 15.0 EGP | Subtotal: 15.0 EGP
+stitch marker | Quantity: 1 | Price: 10.0 EGP | Subtotal: 10.0 EGP
+Wool Yarn (gray) | Quantity: 1 | Price: 80.0 EGP | Subtotal: 80.0 EGP
+Cotton Yarn (pink) | Quantity: 1 | Price: 120.0 EGP | Subtotal: 120.0 EGP
+Wool Yarn (white) | Quantity: 1 | Price: 80.0 EGP | Subtotal: 80.0 EGP
+----------------------------------
+TOTAL: 305.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-15 20:28:25
+----------------------------------
+hook | Quantity: 5 | Price: 15.0 EGP | Subtotal: 75.0 EGP
+Cotton Yarn (red) | Quantity: 1 | Price: 150.0 EGP | Subtotal: 150.0 EGP
+Wool Yarn (gray) | Quantity: 1 | Price: 80.0 EGP | Subtotal: 80.0 EGP
+Wool Yarn (white) | Quantity: 1 | Price: 80.0 EGP | Subtotal: 80.0 EGP
+Cotton Yarn (black) | Quantity: 1 | Price: 80.0 EGP | Subtotal: 80.0 EGP
+Cotton Yarn (pink) | Quantity: 1 | Price: 120.0 EGP | Subtotal: 120.0 EGP
+stitch marker | Quantity: 49 | Price: 10.0 EGP | Subtotal: 490.0 EGP
+----------------------------------
+TOTAL: 1075.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-15 21:21:28
+----------------------------------
+Cotton Yarn (yellow) | Quantity: 15 | Price: 80.0 EGP | Subtotal: 1200.0 EGP
+----------------------------------
+TOTAL: 1200.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-15 22:00:06
+----------------------------------
+hook | Quantity: 1 | Price: 15.0 EGP | Subtotal: 15.0 EGP
+----------------------------------
+TOTAL: 15.0 EGP
+==================================
+
+==================================
+CROCHET YARN SHOP ORDER
+Date: 2026-12-15 22:42:39
+----------------------------------
+stitch marker | Quantity: 6 | Price: 10.0 EGP | Subtotal: 60.0 EGP
+hook | Quantity: 4 | Price: 15.0 EGP | Subtotal: 60.0 EGP
+Wool Yarn (gray) | Quantity: 3 | Price: 80.0 EGP | Subtotal: 240.0 EGP
+Cotton Yarn (red) | Quantity: 2 | Price: 150.0 EGP | Subtotal: 300.0 EGP
+Wool Yarn (white) | Quantity: 2 | Price: 80.0 EGP | Subtotal: 160.0 EGP
+----------------------------------
+TOTAL: 820.0 EGP
+==================================
+

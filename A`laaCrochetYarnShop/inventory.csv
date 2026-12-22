@@ -1,0 +1,9 @@
+id,category,name,price,stock,material,color
+1,Yarn,Wool Yarn - gray,80.0,523,Wool,gray
+2,Yarn,Cotton Yarn - red,150.0,58,Cotton,red
+4,Tool,hook,15.0,13
+5,Yarn,Cotton Yarn - pink,120.0,83,Cotton,pink
+7,Yarn,Wool Yarn - white,80.0,46,Wool,white
+9,Yarn,Cotton Yarn - yellow,120.0,85,Cotton,yellow
+10,Yarn,Wool Yarn - black,80.0,5,Wool,black
+11,Tool,stitch marker,10.0,5
